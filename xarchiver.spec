@@ -1,10 +1,10 @@
 Summary:	A lightweight archiving/compression tool
 Name:		xarchiver
 Version:	0.5.4.27
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		Archiving/Compression
-URL:		https://xarchiver.xfce.org
+URL:		https://github.com/ib/xarchiver
 Source0:	https://github.com/ib/xarchiver/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:	autoconf
